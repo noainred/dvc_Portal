@@ -1,0 +1,210 @@
+[
+  {
+    "id": "sc-1",
+    "name": "Grafana Global Metrics",
+    "url": "https://grafana.internal.dc/d/global-overview",
+    "category": "Monitoring & Metrics",
+    "icon": "Activity",
+    "description": "28 Data Center Real-time CPU, Memory, Thermal & Power Dashboards",
+    "tags": [
+      "Monitoring",
+      "Realtime",
+      "28 DCs"
+    ],
+    "datacenterId": "all",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-2",
+    "name": "NetBox DCIM Asset Manager",
+    "url": "https://netbox.internal.dc/racks/global",
+    "category": "Infrastructure & DCIM",
+    "icon": "Server",
+    "description": "Rack layout, patch panels, power distribution & IPAM across all 28 DCs",
+    "tags": [
+      "DCIM",
+      "Racks",
+      "IPAM"
+    ],
+    "datacenterId": "all",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-3",
+    "name": "Kubernetes Lens / Cluster Portal",
+    "url": "https://k8s-portal.internal.dc/clusters",
+    "category": "Infrastructure & DCIM",
+    "icon": "Boxes",
+    "description": "Multi-cluster K8s management for edge pods deployed in global datacenters",
+    "tags": [
+      "K8s",
+      "Containers",
+      "Pods"
+    ],
+    "datacenterId": "all",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-4",
+    "name": "ServiceNow NOC Incident Desk",
+    "url": "https://servicenow.internal.dc/nav_to.do?uri=incidents",
+    "category": "Incidents & Operations",
+    "icon": "LifeBuoy",
+    "description": "24/7 Global NOC Ticketing, Escalation & Maintenance Logs",
+    "tags": [
+      "NOC",
+      "Tickets",
+      "SLA"
+    ],
+    "datacenterId": "all",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-5",
+    "name": "HashiCorp Vault Key Management",
+    "url": "https://vault.internal.dc/ui/vault/secrets",
+    "category": "Security & IAM",
+    "icon": "KeyRound",
+    "description": "Centralized secrets, SSL certs, and SSH keys for datacenter nodes",
+    "tags": [
+      "Security",
+      "Vault",
+      "Secrets"
+    ],
+    "datacenterId": "all",
+    "isFavorite": false,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-6",
+    "name": "Cisco ACI & Network Topology",
+    "url": "https://aci-controller.internal.dc/topology",
+    "category": "Network & Traffic",
+    "icon": "Network",
+    "description": "Spine-leaf network fabric, BGP routes, and cross-DC dark fiber interconnects",
+    "tags": [
+      "Network",
+      "BGP",
+      "SDN"
+    ],
+    "datacenterId": "all",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-7",
+    "name": "Splunk SIEM Log Analytics",
+    "url": "https://splunk.internal.dc/en-US/app/search",
+    "category": "Incidents & Operations",
+    "icon": "FileText",
+    "description": "Unified syslog, firewall traffic analysis, and audit trails",
+    "tags": [
+      "Logs",
+      "SIEM",
+      "Audit"
+    ],
+    "datacenterId": "all",
+    "isFavorite": false,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-8",
+    "name": "Power & Cooling (PUE Tracker)",
+    "url": "https://chiller-hvac.internal.dc/pue-monitor",
+    "category": "Infrastructure & DCIM",
+    "icon": "Zap",
+    "description": "HVAC, UPS battery health, generator status & PUE telemetry for 28 DCs",
+    "tags": [
+      "HVAC",
+      "Power",
+      "PUE"
+    ],
+    "datacenterId": "all",
+    "isFavorite": false,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-9",
+    "name": "Cloudflare & CDN Traffic Routing",
+    "url": "https://dash.cloudflare.com/global-dc",
+    "category": "Network & Traffic",
+    "icon": "Globe",
+    "description": "Edge DDoS protection, DNS failover, and global traffic steering",
+    "tags": [
+      "DNS",
+      "CDN",
+      "DDoS"
+    ],
+    "datacenterId": "all",
+    "isFavorite": false,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-10",
+    "name": "Veeam / Disaster Recovery Portal",
+    "url": "https://backup.internal.dc/dr-status",
+    "category": "Storage & Backup",
+    "icon": "Database",
+    "description": "Cross-datacenter automated snapshot backups & disaster recovery orchestration",
+    "tags": [
+      "Backup",
+      "DR",
+      "Storage"
+    ],
+    "datacenterId": "all",
+    "isFavorite": false,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-11",
+    "name": "Seoul (ICN-1) Local Management Console",
+    "url": "https://icn1-mgmt.internal.dc/dashboard",
+    "category": "Infrastructure & DCIM",
+    "icon": "Server",
+    "description": "Seoul South Central DC direct IPMI/KVM & local blade controller",
+    "tags": [
+      "ICN-1",
+      "Seoul",
+      "Local Console"
+    ],
+    "datacenterId": "icn-01",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-12",
+    "name": "Frankfurt (FRA-1) Main Exchange Portal",
+    "url": "https://fra1-mgmt.internal.dc/dashboard",
+    "category": "Infrastructure & DCIM",
+    "icon": "Server",
+    "description": "Frankfurt Main Exchange DC direct IPMI/KVM & fiber cross-connect portal",
+    "tags": [
+      "FRA-1",
+      "Frankfurt",
+      "Europe Hub"
+    ],
+    "datacenterId": "fra-01",
+    "isFavorite": true,
+    "createdViaSettings": false
+  },
+  {
+    "id": "sc-13",
+    "name": "Ashburn Virginia (IAD-1) Console",
+    "url": "https://iad1-mgmt.internal.dc/dashboard",
+    "category": "Infrastructure & DCIM",
+    "icon": "Server",
+    "description": "Ashburn Mega DC power grid & high-density GPU cluster management",
+    "tags": [
+      "IAD-1",
+      "Virginia",
+      "GPU Racks"
+    ],
+    "datacenterId": "iad-01",
+    "isFavorite": true,
+    "createdViaSettings": false
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Global Datacenter Operations Portal",
+  "description": "Unified management portal for 28 global data centers with customizable service shortcuts, status monitoring, and Python automation tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
